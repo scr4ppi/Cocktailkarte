@@ -22,6 +22,13 @@ const COCKTAIL_ABEND_ACTIVE = true;
 // HIER LEGST DU FEST, WELCHER COCKTAIL DES ABENDS ES SEIN SOLL (da es keine Rotation mehr gibt)
 const FIXED_COCKTAIL_OF_EVENING = "tequila-sunrise"; 
 
+// Diese Seasonal-Spritzes sind keine Cocktails und erhalten keinen 50%-Rabatt.
+const NON_COCKTAIL_HAPPY_HOUR_IDS = [
+  "aperol-spritz",
+  "lillet",
+  "sarti-lemon"
+];
+
 // --- KARNEVALSKARTE (10.11. 00:00 Uhr bis 12.11. 06:00 Uhr) ---
 const KARNEVAL_PRICE = "9,50€";
 const KARNEVAL_COCKTAILS = [
@@ -385,6 +392,9 @@ function applyWeeklySpecials(cards) {
 
   if (globalDiscount > 0) {
     cards.forEach((card) => {
+      const drinkId = card.dataset.drinkId;
+      if (drinkId && NON_COCKTAIL_HAPPY_HOUR_IDS.includes(drinkId.toLowerCase())) return;
+
       const priceEl = card.querySelector(".price");
       if (!priceEl) return;
 
