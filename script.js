@@ -85,7 +85,14 @@ const cocktailProfiles = [
   { id: "solero", name: "Solero", note: "Vanillig, fruchtig und cremig-süß.", fruity: 5, alcohol: 3, sweet: 5, sour: 2, bitter: 0, creamy: 3 },
   { id: "cuba-libre", name: "Cuba Libre", note: "Rum, Cola und Limette. Süß, frisch und unkompliziert.", fruity: 2, alcohol: 3, sweet: 3, sour: 2, bitter: 1, creamy: 0 },
   { id: "bahama-mama", name: "Bahama Mama", note: "Tropisch, fruchtig und rumlastig.", fruity: 5, alcohol: 4, sweet: 4, sour: 2, bitter: 0, creamy: 1 },
-  { id: "touchdown", name: "Touchdown", note: "Fruchtig, süß-sauer und partygeeignet.", fruity: 5, alcohol: 3, sweet: 4, sour: 3, bitter: 0, creamy: 0 }
+  { id: "touchdown", name: "Touchdown", note: "Fruchtig, süß-sauer und partygeeignet.", fruity: 5, alcohol: 3, sweet: 4, sour: 3, bitter: 0, creamy: 0 },
+  { id: "new-york-sour", name: "New York Sour - Twist", note: "Kräftiger Whiskey Sour mit Rotwein-Note.", fruity: 2, alcohol: 4, sweet: 2, sour: 4, bitter: 1, creamy: 3 },
+  { id: "boulevardier", name: "Boulevardier", note: "Bitter, stark und würzig mit Bourbon.", fruity: 1, alcohol: 5, sweet: 2, sour: 0, bitter: 5, creamy: 0 },
+  { id: "long-island-ice-tea", name: "Long Island Ice Tea", note: "Sehr stark, zitrusfrisch mit Cola-Note.", fruity: 2, alcohol: 5, sweet: 3, sour: 3, bitter: 1, creamy: 0 },
+  { id: "ipanema", name: "Ipanema (Alkoholfrei)", note: "Frisch, limettig und alkoholfrei mit Ginger Ale.", fruity: 4, alcohol: 0, sweet: 3, sour: 4, bitter: 0, creamy: 0 },
+  { id: "maracuja-mule", name: "Maracuja Mule (Alkoholfrei)", note: "Fruchtig, würzig-scharf und alkoholfrei.", fruity: 4, alcohol: 0, sweet: 3, sour: 3, bitter: 1, creamy: 0 },
+  { id: "virgin-colada", name: "Virgin Colada (Alkoholfrei)", note: "Cremig, kokoslastig, süß und alkoholfrei.", fruity: 4, alcohol: 0, sweet: 5, sour: 1, bitter: 0, creamy: 5 },
+  { id: "miami", name: "Miami (Alkoholfrei)", note: "Tropisch-fruchtig, süß und alkoholfrei.", fruity: 5, alcohol: 0, sweet: 4, sour: 2, bitter: 0, creamy: 0 }
 ];
 
 const tasteLabels = [
