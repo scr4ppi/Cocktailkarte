@@ -92,7 +92,10 @@ const cocktailProfiles = [
   { id: "ipanema", name: "Ipanema (Alkoholfrei)", note: "Frisch, limettig und alkoholfrei mit Ginger Ale.", fruity: 4, alcohol: 0, sweet: 3, sour: 4, bitter: 0, creamy: 0 },
   { id: "maracuja-mule", name: "Maracuja Mule (Alkoholfrei)", note: "Fruchtig, würzig-scharf und alkoholfrei.", fruity: 4, alcohol: 0, sweet: 3, sour: 3, bitter: 1, creamy: 0 },
   { id: "virgin-colada", name: "Virgin Colada (Alkoholfrei)", note: "Cremig, kokoslastig, süß und alkoholfrei.", fruity: 4, alcohol: 0, sweet: 5, sour: 1, bitter: 0, creamy: 5 },
-  { id: "miami", name: "Miami (Alkoholfrei)", note: "Tropisch-fruchtig, süß und alkoholfrei.", fruity: 5, alcohol: 0, sweet: 4, sour: 2, bitter: 0, creamy: 0 }
+  { id: "miami", name: "Miami (Alkoholfrei)", note: "Tropisch-fruchtig, süß und alkoholfrei.", fruity: 5, alcohol: 0, sweet: 4, sour: 2, bitter: 0, creamy: 0 },
+  { id: "pumpkin-chai-apfelstrudel", name: "Pumpkin Chai Apfelstrudel", note: "Fruchtig-vanillig, warm-würzig und weich.", fruity: 4, alcohol: 3, sweet: 4, sour: 0, bitter: 0, creamy: 2 },
+  { id: "winter-berry-spritz", name: "Winter Berry Spritz", note: "Beerig-süß, prickelnd und winterlich.", fruity: 5, alcohol: 3, sweet: 4, sour: 1, bitter: 0, creamy: 0 },
+  { id: "gingerbread-colada", name: "Gingerbread Colada", note: "Cremig-fruchtig, samtig und weihnachtlich.", fruity: 4, alcohol: 3, sweet: 5, sour: 0, bitter: 0, creamy: 5 }
 ];
 
 const tasteLabels = [
